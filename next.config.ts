@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "proxy.extractcss.dev",
+        hostname: "cdn.prod.website-files.com",
         pathname: "/**",
       },
       {

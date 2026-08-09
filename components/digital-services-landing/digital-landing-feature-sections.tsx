@@ -26,13 +26,13 @@ const BTN_VIDEO_INK = `inline-flex h-14 min-w-[12rem] items-center justify-cente
 const BTN_WHITE_ON_NAVY = `inline-flex h-14 min-w-[12rem] items-center justify-center ${R_BTN} bg-white px-6 text-lg font-medium ${TEXT_INK} no-underline shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-opacity hover:opacity-92 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-ink`;
 
 const IMG_ECOM =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e40dd7ce32fa8d81385e1_unnamed%20(5).jpg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e40dd7ce32fa8d81385e1_unnamed%20(5).jpg";
 
 const IMG_VIDEO =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e41592e7bb1c0e63c05a9_unnamed%20(6).jpg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e41592e7bb1c0e63c05a9_unnamed%20(6).jpg";
 
 const IMG_MARKETING =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e41b45afe7e8355898c24_unnamed%20(7).jpg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e41b45afe7e8355898c24_unnamed%20(7).jpg";
 
 export function DigitalLandingFeatureSections() {
   return (

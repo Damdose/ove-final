@@ -5,10 +5,10 @@ import { IT_FEATURE_ICON, IT_FEATURES } from "./content";
 const lavender = "#bf86ff";
 
 const IT_PHOTO_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692730dfa417929d47db1738_Image%20(72).avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692730dfa417929d47db1738_Image%20(72).avif";
 
 const MONITOR_ICON_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ec612f6c6607a5624ca_computer_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ec612f6c6607a5624ca_computer_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg";
 
 const BUBBLE_POSITIONS = [
   { className: "left-[6%] top-[10%] sm:left-[8%] sm:top-[12%]" },

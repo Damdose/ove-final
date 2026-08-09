@@ -52,12 +52,12 @@ export interface FaqItem {
 }
 
 export const LOGO_MARQUEE_SRCS: string[] = [
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10169_Bouygues-Logo-bianco.avif",
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016f_VE_RGB_W.webp",
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10166_Eiffage_Energie-systemes_2400_03_white_RGB-resize1024x398-crop1001x339-resize500x169.avif",
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016c_SPIE-logo.avif",
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10179_ENGIE-Customer-References-Logo%402x.6c4974215afc9e93f8694f555d6ceacc4a4c32d2.avif",
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10174_logo_snef_v3.avif",
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10169_Bouygues-Logo-bianco.avif",
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016f_VE_RGB_W.webp",
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10166_Eiffage_Energie-systemes_2400_03_white_RGB-resize1024x398-crop1001x339-resize500x169.avif",
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016c_SPIE-logo.avif",
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10179_ENGIE-Customer-References-Logo%402x.6c4974215afc9e93f8694f555d6ceacc4a4c32d2.avif",
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10174_logo_snef_v3.avif",
 ];
 
 export const WHY_CHOOSE_CARDS: { title: ReactNode; body: string }[] = [
@@ -276,7 +276,7 @@ export const TESTIMONIAL_SLIDES: TestimonialSlide[] = [
     quote:
       "« Ovedex a transformé la gestion de notre système d’information. Leur réactivité et la qualité de leur infogérance nous ont permis d’éliminer les interruptions et de sécuriser entièrement notre infrastructure. Une équipe sur laquelle on peut vraiment compter. »",
     avatarSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/691e5a2f4ad9018806391cc6_hardloop-portrait-xs.avif",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/691e5a2f4ad9018806391cc6_hardloop-portrait-xs.avif",
     name: "Julien M.",
     role: "Directeur Général — Groupe Sirotech",
   },
@@ -284,9 +284,9 @@ export const TESTIMONIAL_SLIDES: TestimonialSlide[] = [
     quote:
       "« Nous travaillons avec Ovedex Solutions depuis plusieurs années pour la vidéosurveillance et le contrôle d’accès de nos sites. Leur rigueur, leur expertise technique et la fiabilité des installations en font un partenaire de confiance pour nos environnements sensibles. »",
     avatarSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29.png",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29.png",
     avatarSrcSet:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29-p-500.png 500w, https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29-p-800.png 800w, https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29.png 884w",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29-p-500.png 500w, https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29-p-800.png 800w, https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29.png 884w",
     avatarSizes: "(max-width: 884px) 100vw, 884px",
     name: "Sophie L.",
     role: "Responsable Sécurité — Hôtellerie Excellence France",
@@ -295,7 +295,7 @@ export const TESTIMONIAL_SLIDES: TestimonialSlide[] = [
     quote:
       "« Ovedex Digital nous a accompagné sur la refonte de notre site et la mise en place de nos campagnes. Les résultats ont été immédiats : plus de visibilité, plus de leads et une image de marque enfin à la hauteur de nos ambitions. Un accompagnement irréprochable. »",
     avatarSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e367d947cc30e4abbaedd_Benali%2C%20Karim%20Headshot%202023_Web.jpg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e367d947cc30e4abbaedd_Benali%2C%20Karim%20Headshot%202023_Web.jpg",
     name: "Karim B.",
     role: "CEO — Aspen France",
   },

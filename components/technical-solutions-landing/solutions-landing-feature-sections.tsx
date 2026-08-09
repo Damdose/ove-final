@@ -18,13 +18,13 @@ import { GTB_BULLETS, SURETE_STATS } from "./technical-solutions-landing-content
 const solutions = POLE_THEMES.solutions;
 
 const IMG_SURETE_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e41f6589353eb72890f1c_unnamed%20(8).jpg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e41f6589353eb72890f1c_unnamed%20(8).jpg";
 
 const PHOTO_RESEAU =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
 
 const IMG_GTB_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e4242d89d4813ba20ef9d_unnamed%20(9).jpg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e4242d89d4813ba20ef9d_unnamed%20(9).jpg";
 
 const BTN_WHITE_ON_NAVY = `inline-flex h-14 min-w-[12rem] items-center justify-center ${R_BTN} bg-white px-6 text-lg font-medium ${TEXT_INK} no-underline shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-opacity hover:opacity-92 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-ink`;
 

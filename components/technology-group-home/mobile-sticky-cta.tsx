@@ -20,7 +20,7 @@ export function MobileStickyCta() {
           width={28}
           height={28}
           alt="WhatsApp"
-          src="https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69305d25a750d6d9e5271492_whatsapp.svg"
+          src="https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69305d25a750d6d9e5271492_whatsapp.svg"
           className="h-7 w-7"
         />
       </Link>
@@ -37,7 +37,7 @@ export function MobileStickyCta() {
           width={32}
           height={32}
           alt="WhatsApp"
-          src="https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69305d25a750d6d9e5271492_whatsapp.svg"
+          src="https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69305d25a750d6d9e5271492_whatsapp.svg"
           className="h-8 w-8"
         />
       </Link>

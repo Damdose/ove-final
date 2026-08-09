@@ -3,7 +3,7 @@ import Link from "next/link";
 import { GTB_BULLETS, GTB_IMAGE_SRC } from "./technical-solutions-landing-content";
 
 const GTB_BG =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692c58203f71462c74b79fbd/_Rectangle%205959%20/(7/').avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692c58203f71462c74b79fbd/_Rectangle%205959%20/(7/').avif";
 
 export function SolutionsGtbSection() {
   return (

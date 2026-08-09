@@ -6,7 +6,7 @@ import { DIGITAL_FEATURES } from "./content";
 const accent = "#58C69F";
 
 const DIGITAL_PHOTO_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272ff20cb48a33e24329f5_photo%20(1).avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272ff20cb48a33e24329f5_photo%20(1).avif";
 
 export function DigitalOfferingSection() {
   return (

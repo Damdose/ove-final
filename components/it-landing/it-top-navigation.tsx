@@ -20,10 +20,10 @@ import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react"
 import { IT_LOGO_SRC, IT_SERVICE_NAV_TABS } from "./it-landing-data";
 
 const PHONE_ICON_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e73fd44bd92aabd5175_Icon%20(22).svg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e73fd44bd92aabd5175_Icon%20(22).svg";
 
 const EMAIL_ICON_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e7381c78eab45715fa3_Icon%20(24).svg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e7381c78eab45715fa3_Icon%20(24).svg";
 
 function ChevronDownIcon({ className }: { className?: string }) {
   return (

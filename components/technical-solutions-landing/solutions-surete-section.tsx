@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SURETE_IMAGE_SRC, SURETE_STATS } from "./technical-solutions-landing-content";
 
 const SURETE_BG =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692c759b92cbf0e373d9aea7/_Rectangle%205959%20/(9/').avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692c759b92cbf0e373d9aea7/_Rectangle%205959%20/(9/').avif";
 
 export function SolutionsSureteSection() {
   return (

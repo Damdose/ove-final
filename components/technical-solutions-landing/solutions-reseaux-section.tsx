@@ -2,10 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 
 const RESEAUX_PHOTO_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
 
 const RESEAUX_BG =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927305bf82e4c40a8984015/_Rectangle%205959%20/(1/').avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927305bf82e4c40a8984015/_Rectangle%205959%20/(1/').avif";
 
 export function SolutionsReseauxSection() {
   return (

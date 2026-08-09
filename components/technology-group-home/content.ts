@@ -33,17 +33,17 @@ const PILLAR_OVERLAY_ICONS: Record<
 > = {
   digital: {
     pillarIconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ec612f6c6607a5624ca_computer_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ec612f6c6607a5624ca_computer_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
     pillarIconSquareClass: "bg-[#57C4A5]",
   },
   solutions: {
     pillarIconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f7b8c6c70a57f79a590_network_manage_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f7b8c6c70a57f79a590_network_manage_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
     pillarIconSquareClass: "bg-[#7DAAF1]",
   },
   it: {
     pillarIconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f213787d8b3474da720_lock_24dp_FFF_FILL0_wght400_GRAD0_opsz24%20(1).svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f213787d8b3474da720_lock_24dp_FFF_FILL0_wght400_GRAD0_opsz24%20(1).svg",
     pillarIconSquareClass: "bg-[#C287F4]",
   },
 };
@@ -112,28 +112,28 @@ export interface NewsArticle {
 
 export const LOGO_IMAGES: LogoSlide[] = [
   {
-    src: "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10169_Bouygues-Logo-bianco.avif",
+    src: "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10169_Bouygues-Logo-bianco.avif",
     alt: "",
   },
   {
-    src: "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016f_VE_RGB_W.webp",
+    src: "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016f_VE_RGB_W.webp",
     alt: "",
   },
   {
-    src: "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10166_Eiffage_Energie-systemes_2400_03_white_RGB-resize1024x398-crop1001x339-resize500x169.avif",
+    src: "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10166_Eiffage_Energie-systemes_2400_03_white_RGB-resize1024x398-crop1001x339-resize500x169.avif",
     alt: "",
   },
   {
-    src: "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016c_SPIE-logo.avif",
+    src: "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016c_SPIE-logo.avif",
     alt: "",
   },
   {
-    src: "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10179_ENGIE-Customer-References-Logo%402x.6c4974215afc9e93f8694f555d6ceacc4a4c32d2.avif",
+    src: "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10179_ENGIE-Customer-References-Logo%402x.6c4974215afc9e93f8694f555d6ceacc4a4c32d2.avif",
     alt: "",
     width: 100,
   },
   {
-    src: "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10174_logo_snef_v3.avif",
+    src: "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10174_logo_snef_v3.avif",
     alt: "",
   },
 ];
@@ -146,7 +146,7 @@ export const STATS: StatItem[] = [
 
 /** Vignette si aucune vidéo YouTube n’est configurée (iframe désactivée). */
 export const SOCIAL_PROOF_VIDEO_POSTER_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
 
 /**
  * URL YouTube (`watch`, `youtu.be`, `embed`). L’ID est extrait pour l’iframe.
@@ -168,7 +168,7 @@ export const SOCIAL_PROOF_YOUTUBE_EMBED_ID: string | null = (() => {
 })();
 
 const PILLAR_CDN_BASE =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30";
 
 /**
  * Section « 3 pôles » : images des cartes. Modifiez ici pour changer les visuels
@@ -208,17 +208,17 @@ export const DIGITAL_FEATURES: DigitalFeature[] = [
   {
     id: "w-node-c71c08cd-8ad6-6159-4255-24ab4d81db97-06391c15",
     iconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ec612f6c6607a5624ca_computer_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ec612f6c6607a5624ca_computer_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
     text: "Création de sites web & e-commerce sur mesure",
   },
   {
     iconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ee30a6c771f5fe28fca_campaign_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2ee30a6c771f5fe28fca_campaign_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
     text: "Stratégies digitales & campagnes d'acquisition",
   },
   {
     iconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2effe5eb89d939cccd2e_content_copy_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2effe5eb89d939cccd2e_content_copy_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
     text: "Production de contenus : vidéos, visuels & motion design",
   },
 ];
@@ -227,25 +227,25 @@ export const SOLUTION_LINKS: SolutionLinkItem[] = [
   {
     href: "/solutions",
     iconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f213787d8b3474da720_lock_24dp_FFF_FILL0_wght400_GRAD0_opsz24%20(1).svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f213787d8b3474da720_lock_24dp_FFF_FILL0_wght400_GRAD0_opsz24%20(1).svg",
     label: "Systèmes de sûreté électronique",
   },
   {
     href: "/solutions",
     iconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f7b8c6c70a57f79a590_network_manage_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f7b8c6c70a57f79a590_network_manage_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
     label: "Réseaux, communication & infrastructures",
   },
   {
     href: "/solutions",
     iconSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f52d0c439ce18a64800_door_front_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2f52d0c439ce18a64800_door_front_24dp_FFF_FILL0_wght400_GRAD0_opsz24.svg",
     label: "GTB / GTC & solutions IoT",
   },
 ];
 
 const itArrow =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2e4071875a40859f23f6_arrow_forward_24dp_FFF_FILL0_wght400_GRAD0_opsz24%20(1).svg";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e2e4071875a40859f23f6_arrow_forward_24dp_FFF_FILL0_wght400_GRAD0_opsz24%20(1).svg";
 
 export const IT_FEATURES: ItFeature[] = [
   {
@@ -296,14 +296,14 @@ export const WHY_CARDS: WhyCard[] = [
 
 /** Photo grande tuile « Pourquoi choisir » — modifiable avec les autres visuels. */
 export const WHY_PHOTO_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273165bf2a4cd5e47b3af5_Card%20(4).avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273165bf2a4cd5e47b3af5_Card%20(4).avif";
 
 export const TESTIMONIALS: Testimonial[] = [
   {
     quote:
       "« Ovedex a transformé la gestion de notre système d’information. Leur réactivité et la qualité de leur infogérance nous ont permis d’éliminer les interruptions et de sécuriser entièrement notre infrastructure. Une équipe sur laquelle on peut vraiment compter. »",
     avatarSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/691e5a2f4ad9018806391cc6_hardloop-portrait-xs.avif",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/691e5a2f4ad9018806391cc6_hardloop-portrait-xs.avif",
     name: "Julien M.",
     role: "Directeur Général — Groupe Sirotech",
   },
@@ -311,7 +311,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       "« Nous travaillons avec Ovedex Solutions depuis plusieurs années pour la vidéosurveillance et le contrôle d’accès de nos sites. Leur rigueur, leur expertise technique et la fiabilité des installations en font un partenaire de confiance pour nos environnements sensibles. »",
     avatarSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29.png",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e363781f35fb629570463_Capture%20d%E2%80%99e%CC%81cran%202025-12-02%20a%CC%80%2001.43.29.png",
     avatarSizes: "(max-width: 884px) 100vw, 884px",
     name: "Sophie L.",
     role: "Responsable Sécurité —\n                          Hôtellerie Excellence France",
@@ -320,7 +320,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       "« Ovedex Digital nous a accompagné sur la refonte de notre site et la mise en place de nos campagnes. Les résultats ont été immédiats : plus de visibilité, plus de leads et une image de marque enfin à la hauteur de nos ambitions. Un accompagnement irréprochable. »",
     avatarSrc:
-      "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e367d947cc30e4abbaedd_Benali%2C%20Karim%20Headshot%202023_Web.jpg",
+      "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/692e367d947cc30e4abbaedd_Benali%2C%20Karim%20Headshot%202023_Web.jpg",
     name: "Karim B.",
     role: "CEO — Aspen France",
   },

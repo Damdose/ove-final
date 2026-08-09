@@ -1,27 +1,27 @@
 /** URLs distantes (extrait Webflow) — hébergeur autorisé dans `next.config.ts`. */
 export const CONTACT_PAGE_IMAGES = {
   iconPhone:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e73fd44bd92aabd5175_Icon%20(22).svg",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e73fd44bd92aabd5175_Icon%20(22).svg",
   iconCallback:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e739dd4d2fb9085a7c3_Icon%20(23).svg",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e739dd4d2fb9085a7c3_Icon%20(23).svg",
   iconEmail:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e7381c78eab45715fa3_Icon%20(24).svg",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273e7381c78eab45715fa3_Icon%20(24).svg",
   logoVe:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016f_VE_RGB_W.webp",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016f_VE_RGB_W.webp",
   logoSpie:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016c_SPIE-logo.avif",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c1016c_SPIE-logo.avif",
   logoBouygues:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10169_Bouygues-Logo-bianco.avif",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10169_Bouygues-Logo-bianco.avif",
   logoEngie:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10179_ENGIE-Customer-References-Logo%402x.6c4974215afc9e93f8694f555d6ceacc4a4c32d2.avif",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69273d1bf906339f22c10179_ENGIE-Customer-References-Logo%402x.6c4974215afc9e93f8694f555d6ceacc4a4c32d2.avif",
   ecosystemDigital:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272cae8100e0f086f41aa9_Group%20427319225%20(1).avif",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272cae8100e0f086f41aa9_Group%20427319225%20(1).avif",
   ecosystemSolutions:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272caefd35e7d609f260fe_Group%20427319225%20(2).avif",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272caefd35e7d609f260fe_Group%20427319225%20(2).avif",
   ecosystemIt:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272cae44df9872fa88bd0f_Group%20427319225%20(3).avif",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69272cae44df9872fa88bd0f_Group%20427319225%20(3).avif",
   whatsapp:
-    "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69305d25a750d6d9e5271492_whatsapp.svg",
+    "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/69305d25a750d6d9e5271492_whatsapp.svg",
 } as const;
 
 export interface EcosystemCardData {

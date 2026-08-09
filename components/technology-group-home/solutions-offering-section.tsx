@@ -5,7 +5,7 @@ import { SOLUTION_LINKS } from "./content";
 const accent = "#7DAAF1";
 
 const SOLUTIONS_PHOTO_SRC =
-  "https://proxy.extractcss.dev/https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
+  "https://cdn.prod.website-files.com/691e5a2f4ad9018806391c30/6927308251d553db88a7ad52_photo%20(2).avif";
 
 function ArrowUpRightIcon({ className }: { className?: string }) {
   return (
