@@ -15,6 +15,7 @@ import {
   VIDEO_CLIENT_VALUES,
   VIDEO_NEED_LABELS,
   VIDEO_NEED_VALUES,
+  formatPhone,
   type CompanySizeValue,
   type ContactFormPayload,
   type ContactFormResponse,
@@ -114,7 +115,7 @@ export async function POST(request: Request): Promise<Response> {
     rows = [
       ["Client", client.label],
       ["Nom", fullName],
-      ["Téléphone", phone],
+      ["Téléphone", formatPhone(phone)],
       ["E-mail", email],
       ["Code postal du site", `${postalCode} (${department ? department.name : "reste de la France"})`],
       ["Lieu à équiper", client.sites[siteType]],
