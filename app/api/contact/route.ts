@@ -5,17 +5,26 @@ import {
   CONTACT_POLE_VALUES,
   CONTACT_REASON_VALUES,
   EMAIL_RE,
+  MAX_CAMERAS,
   MAX_LEN,
+  PHONE_RE,
   POLE_LABELS,
   REASON_LABELS,
   TIMELINE_LABELS,
+  VIDEO_CLIENTS,
+  VIDEO_CLIENT_VALUES,
+  VIDEO_NEED_LABELS,
+  VIDEO_NEED_VALUES,
   type CompanySizeValue,
   type ContactFormPayload,
   type ContactFormResponse,
   type ContactPoleChoice,
   type ContactReasonValue,
   type TimelineValue,
+  type VideoClientValue,
+  type VideoNeedValue,
 } from "@/lib/contact-form";
+import { departmentOf, POSTAL_CODE_RE } from "@/lib/service-area";
 
 /**
  * Expéditeur et destinataire des notifications de formulaire.
@@ -28,6 +37,8 @@ import {
  * Les deux valeurs sont définies dans les variables d'environnement Vercel.
  */
 const TO = process.env.CONTACT_FORM_TO?.trim() || CONTACT.email;
+/** Destinataire des devis vidéosurveillance. À définir dans Vercel : le dépôt est public. */
+const VIDEO_TO = process.env.CONTACT_FORM_VIDEO_TO?.trim() || TO;
 const FROM = process.env.CONTACT_FORM_FROM?.trim() || "Ovedex <onboarding@resend.dev>";
 
 function clean(value: unknown, max: number = MAX_LEN.short): string {
@@ -72,6 +83,47 @@ export async function POST(request: Request): Promise<Response> {
   if (payload.form === "newsletter") {
     subject = `Newsletter — nouvelle inscription (${email})`;
     rows = [["E-mail", email]];
+  } else if (payload.form === "devis-video") {
+    const fullName = clean(payload.fullName);
+    const phone = clean(payload.phone);
+    const postalCode = clean(payload.postalCode);
+    const organization = clean(payload.organization);
+    const message = clean(payload.message, MAX_LEN.message);
+    const clientType = clean(payload.clientType) as VideoClientValue;
+    const siteType = clean(payload.siteType);
+    const need = clean(payload.need) as VideoNeedValue;
+
+    const cameraCount = payload.cameraCount;
+
+    if (!VIDEO_CLIENT_VALUES.includes(clientType)) return json({ ok: false, error: "invalid_fields" }, 400);
+    const client = VIDEO_CLIENTS[clientType];
+    if (
+      fullName.length < 2 ||
+      !POSTAL_CODE_RE.test(postalCode) ||
+      !PHONE_RE.test(phone) ||
+      !Object.hasOwn(client.sites, siteType) ||
+      (client.organization && organization.length < 2) ||
+      !VIDEO_NEED_VALUES.includes(need) ||
+      (cameraCount !== undefined && !(Number.isInteger(cameraCount) && cameraCount >= 1 && cameraCount <= MAX_CAMERAS))
+    ) {
+      return json({ ok: false, error: "invalid_fields" }, 400);
+    }
+
+    const department = departmentOf(postalCode);
+    subject = `Devis vidéosurveillance — ${client.label} — ${client.sites[siteType]} — ${postalCode}`;
+    rows = [
+      ["Client", client.label],
+      ["Nom", fullName],
+      ["Téléphone", phone],
+      ["E-mail", email],
+      ["Code postal du site", `${postalCode} (${department ? department.name : "reste de la France"})`],
+      ["Lieu à équiper", client.sites[siteType]],
+      ["Besoin", VIDEO_NEED_LABELS[need]],
+      ["Nombre de caméras", cameraCount === undefined ? "À définir" : String(cameraCount)],
+      ["Origine", "Page /devis-videosurveillance"],
+    ];
+    if (client.organization) rows.splice(1, 0, [client.organization.label, organization]);
+    if (message) rows.push(["Message", message]);
   } else {
     const firstName = clean(payload.firstName);
     const lastName = clean(payload.lastName);
@@ -131,7 +183,7 @@ export async function POST(request: Request): Promise<Response> {
     const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
       from: FROM,
-      to: [TO],
+      to: [payload.form === "devis-video" ? VIDEO_TO : TO],
       replyTo: email,
       subject,
       text,

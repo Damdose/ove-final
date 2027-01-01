@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/digital`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/it`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/solutions`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${base}/devis-videosurveillance`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/contact`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/a-propos`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/case-studies`, changeFrequency: "weekly", priority: 0.8 },
