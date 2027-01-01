@@ -12,6 +12,11 @@
   --color-foreground: var(--foreground);
   /** Encre marque homepage / pages pôle (#0D0B4A) — voir lib/home-ui.ts `INK` */
   --color-brand-ink: #0d0b4a;
+  /** Turquoise de l’anneau du logo, et ses déclinaisons (texte : `teal-deep`). */
+  --color-brand-teal: #00b9c8;
+  --color-brand-teal-deep: #00707c;
+  --color-brand-teal-mid: #7fd3db;
+  --color-brand-teal-soft: #e6f6f8;
   --font-sans: var(--font-inter);
   /* Figtree : titres / accroches (section suivante si tu valides) */
   --font-display: var(--font-figtree);
@@ -110,6 +115,38 @@
   @keyframes float {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-14px); }
+  }
+
+  /* Landing pages sûreté : balayage d’une caméra, passage d’une ligne d’analyse. */
+  @keyframes camera-sweep {
+    from { transform: rotate(32deg); }
+    to { transform: rotate(-32deg); }
+  }
+
+  @keyframes camera-pan {
+    from { transform: rotate(-9deg); }
+    to { transform: rotate(9deg); }
+  }
+
+  @keyframes signal {
+    from { transform: scale(0.04); opacity: 0.55; }
+    to { transform: scale(1); opacity: 0; }
+  }
+
+  @keyframes marker-ring {
+    0% { transform: scale(1); opacity: 0.7; }
+    70%, 100% { transform: scale(1.9); opacity: 0; }
+  }
+
+  @keyframes dome-on {
+    from { transform: translateY(-6px); opacity: 0; }
+    to { transform: none; opacity: 1; }
+  }
+
+  @keyframes screen-scan {
+    0% { top: 0; opacity: 0; }
+    8%, 60% { opacity: 1; }
+    70%, 100% { top: 100%; opacity: 0; }
   }
 
   @keyframes dash {
