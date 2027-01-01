@@ -128,8 +128,14 @@ export const VIDEO_NEED_LABELS: Record<VideoNeedValue, string> = {
 /** Nombre de caméras maximal accepté par le formulaire. */
 export const MAX_CAMERAS = 200;
 
-/** 8 à 20 caractères : chiffres, espaces, points, tirets, parenthèses, « + » initial. */
-export const PHONE_RE = /^\+?[\d\s().-]{8,20}$/;
+/** Numéro français complet : 10 chiffres, ou +33 / 0033 et 9 chiffres. Espaces, points et tirets acceptés. */
+export const PHONE_RE = /^(?:0|(?:\+|00)33[\s.-]*(?:\(0\))?)[\s.-]*[1-9](?:[\s.-]*\d){8}$/;
+
+/** Remet un numéro valide au format « 06 12 34 56 78 ». */
+export function formatPhone(value: string): string {
+  const national = `0${value.replace(/\D/g, "").slice(-9)}`;
+  return national.replace(/(\d{2})(?=\d)/g, "$1 ");
+}
 
 export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
