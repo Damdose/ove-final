@@ -41,7 +41,7 @@ interface FieldDef {
 
 const BASE_FIELDS: FieldDef[] = [
   { id: "name", label: "Nom et prénom", type: "text", autoComplete: "name", error: "Indiquez votre nom." },
-  { id: "phone", label: "Téléphone", type: "tel", autoComplete: "tel", error: "Indiquez un numéro de téléphone valide." },
+  { id: "phone", label: "Téléphone", type: "tel", autoComplete: "tel", error: "Indiquez un numéro à 10 chiffres, par exemple 06 12 34 56 78." },
   { id: "email", label: "E-mail", type: "email", autoComplete: "email", error: "Indiquez une adresse e-mail valide." },
   { id: "postalCode", label: "Code postal du site", type: "text", autoComplete: "postal-code", error: "Indiquez un code postal à 5 chiffres." },
 ];
@@ -86,6 +86,9 @@ export function QuoteForm() {
       return;
     }
     titleRef.current?.focus({ preventScroll: true });
+    // La carte rétrécit après l’envoi ou un changement d’étape : on garde son titre à l’écran.
+    const top = titleRef.current?.getBoundingClientRect().top ?? 0;
+    if (top < 0 || top > window.innerHeight * 0.8) titleRef.current?.scrollIntoView({ block: "center", behavior: "instant" });
   }, [step, sent]);
 
   async function submit(ev: FormEvent) {
